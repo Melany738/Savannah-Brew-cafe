@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation form</title>
+    <link rel="stylesheet" href="tablereservation.css">
+</head>
+<body>
+    <div class="form">
+    <form>
+        <label for="name">Fullname</label><br>
+        <input type="text" id="name" name="name"><br><br>
+        <label for="number">Phone number</label><br>
+        <input type="Number" id="number" name="number"><br><br>
+        <label for="email">Email address</label><br>
+        <input type="email" id="email" name="email"><br><br>
+        <label for="guests">Number of Guests</label><br>
+        <input type="Number" id="guests" name="guests"><br><br>
+        <label for="date">Date</label><br>
+        <input type="date" id="date" name="date"><br><br>
+        <label for="time">Time</label><br>
+        <input type="time" id="time" name="time"><br><br>
+        <div>
+            <h3>Occassion</h3>
+        </div>
+        <label for="meetings">Business meetings</label>
+        <input type="checkbox" id="meetings" name="meetings"><br><br>
+        <label for="catch-up">Casual catch-up</label>
+        <input type="checkbox" id="catch-up" name="catch-up"><br><br>
+        <label for="birthday">Birthday</label>
+        <input type="checkbox" id="birthday" name="birthday"><br><br>
+        <label for="study">Study sessions</label>
+        <input type="checkbox" id="study" name="study"><br><br>
+        <label for="preference">Seating preference</label>
+        <select id="preference" name="preference">
+            <option value="v1">The Terrace</option>
+            <option value="v2">The study</option>
+            <option value="v3">The bar</option>
+        </select><br><br>
+        <textarea rows="10" columns="30"></textarea><br><br>
+        <button type="submit">Submit</button>
+    </form>
+    <footer>
+        <h3>Notice!</h3>
+        <p>For groups with more than eight or parties please call us directly</p>
+        <h2>contact us: 0140094066</h2>
+    </footer>
+    </div>
+</body>
+</html>

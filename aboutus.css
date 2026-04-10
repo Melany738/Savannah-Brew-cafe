@@ -1,0 +1,29 @@
+.image-container{
+    position: relative;
+    width: 100%;
+}
+.image-container img{
+    width: 100%;
+    display: block;
+}
+.bottom-text h3{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    color: rgba(48, 43, 37, 0.7);
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: xx-large;
+}
+body{
+    background-color: #f5e6ca;
+    color: #3e362e;
+    font-family: 'Playfair Display', sans-serif;
+}
+@media screen and(max-width:600px){
+    .container{
+        flex-direction: column;
+    }
+}

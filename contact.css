@@ -1,0 +1,28 @@
+body{
+    background-color: #F5F2ed;
+    color: #2c2421;
+    font-family: 'Playfair Display', sans-serif;
+    letter-spacing: 2px;
+}
+.image img{
+    width: 100%;
+}
+.lenore h3{
+    text-align: center;
+}
+/* .lenore p{
+    text-align: center;
+} */
+footer{
+    background-color: chocolate;
+    padding: 15px;
+}
+.logo h3{
+    display: inline-block;
+    text-align: justify;
+}
+@media screen and(max-width:600px){
+    .project{
+        flex-direction: column;
+    }
+}

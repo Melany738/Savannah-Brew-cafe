@@ -1,0 +1,43 @@
+header h2{
+    font-family: 'Arvo', serif;
+}
+header p{
+    font-family: 'Montserrat', sans-serif;
+}
+header{
+    background-color: burlywood;
+    text-align: center;
+    padding: 15px 20px;
+}
+.navbar{
+    background-color: teal;
+    display: flex;
+}
+.navbar a{
+    color: black;
+    text-align: center;
+    text-decoration: none;
+    padding: 15px;
+}
+.navbar a:hover{
+    background-color: crimson;
+    color: white;
+}
+/* .navbar a:visited{
+    color: brown;
+} */
+img{
+    width: 100%;
+    object-fit: inherit;
+}
+footer{
+    background-color: burlywood;
+    text-align: center;
+    color: black;
+    padding: 30px;
+}
+@media screen and(min-width: 800px){
+    .navbar .project{
+        flex-direction: column;
+    }
+}
